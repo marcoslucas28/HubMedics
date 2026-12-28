@@ -1,0 +1,99 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background-color: var(--primary-color-container);
+  position: relative;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  font-family: "Red Hat Text", sans-serif;
+  color: var(--outline-color);
+  text-decoration: none;
+}
+
+.logo strong {
+  color: var(--primary-color);
+}
+
+.nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  flex-direction: row;
+  gap: 10px;
+  display: flex;
+  background-color: #ffffff;
+  padding: 20px;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+
+  transition:
+    opacity 0.3s ease,
+    transform 1s ease,
+    visibility 0.3s;
+}
+
+.nav.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-family: "Instruments Sans", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.cta-button-desktop {
+  display: none;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cta-button-mobile {
+  background-color: var(--primary-color);
+  padding: 8px 16px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+}
+
+.cta-button-mobile img {
+  width: 16px;
+}
+
+.cta-button-mobile span {
+  color: var(--white-color);
+  font-weight: 600;
+  font-family: "Instruments Sans", sans-serif;
+}
+
+.menu-toggle {
+  background-color: #ffffff;
+  border: var(--border-color) 1px solid;
+  border-radius: 50%;
+  width: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px;
+}
+
+.menu-toggle span {
+  display: none;
+}

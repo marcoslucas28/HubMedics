@@ -1,6 +1,6 @@
 :root {
-  --primary-color: #0049aa;
-  --primary-color-container: #0360d9;
+  --primary-color-container: #e1eeff;
+  --primary-color: #0360d9;
   --secondary-color: #495d8d;
   --secondary-color-container: #b4c9ff;
   --text-color: #424654;
@@ -8,4 +8,14 @@
   --main-card-text-color: #dde5ff;
   --white-color: #ffffff;
   --outline-color: #191b23;
+  --border-color: #c2c6d6;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: 100%;
+  background-color: var(--outline-color);
 }
