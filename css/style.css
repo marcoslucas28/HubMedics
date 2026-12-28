@@ -19,6 +19,17 @@ html {
   height: 100%;
 }
 
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+}
+
 .cta-button-mobile {
   background-color: var(--primary-color);
   padding: 16px;
@@ -48,4 +59,10 @@ html {
   color: var(--white-color);
   font-weight: 600;
   font-family: "Instruments Sans", sans-serif;
+}
+
+section h2 {
+  font-size: 28px;
+  font-family: "Red Hat Text", sans-serif;
+  color: var(--title-color);
 }

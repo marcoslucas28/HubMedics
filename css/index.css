@@ -94,3 +94,70 @@
   margin: 0;
   font-size: 12px;
 }
+
+.services {
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.services-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.service-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: var(--border-color) 1px solid;
+  border-radius: 16px;
+  transition: all 0.5s ease-in-out;
+}
+
+.service-card.selected {
+  border: var(--primary-color) 1px solid;
+  background-color: var(--primary-color);
+}
+
+.service-card img {
+  width: 30px;
+  background-color: #e6f0fc;
+  padding: 14px;
+  border-radius: 50%;
+}
+
+.service-card.selected img {
+  background-color: #ffffff;
+}
+
+.service-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.service-card-content h3 {
+  font-family: "Red Hat Text", sans-serif;
+  color: var(--title-color);
+  margin: 0;
+  font-size: 20px;
+}
+
+.service-card.selected .service-card-content h3 {
+  color: var(--white-color);
+}
+
+.service-card-content p {
+  font-family: "Instruments Sans", sans-serif;
+  color: var(--text-color);
+  margin: 0;
+  font-size: 14px;
+}
+
+.service-card.selected .service-card-content p {
+  color: var(--main-card-text-color);
+}
