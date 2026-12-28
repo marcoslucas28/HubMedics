@@ -17,5 +17,35 @@ html {
   padding: 0;
   overflow: hidden;
   height: 100%;
-  background-color: var(--outline-color);
+}
+
+.cta-button-mobile {
+  background-color: var(--primary-color);
+  padding: 16px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta-button-mobile.reverse {
+  background-color: #ffffff;
+  border: var(--primary-color) 1px solid;
+}
+
+.cta-button-mobile.reverse span {
+  color: var(--primary-color);
+}
+
+.cta-button-mobile img {
+  width: 16px;
+}
+
+.cta-button-mobile span {
+  color: var(--white-color);
+  font-weight: 600;
+  font-family: "Instruments Sans", sans-serif;
 }
