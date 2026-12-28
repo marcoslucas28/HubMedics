@@ -51,3 +51,46 @@
   flex-direction: column;
   gap: 8px;
 }
+
+.data {
+  background-color: var(--primary-color);
+  display: flex;
+  padding: 24px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.data-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+
+.data-card:not(:last-child) {
+  position: relative;
+}
+
+.data-card:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: -50%;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.data-card h3 {
+  font-family: "Red Hat Text", sans-serif;
+  color: var(--white-color);
+  margin: 0;
+  font-size: 28px;
+}
+
+.data-card span {
+  font-family: "Instruments Sans", sans-serif;
+  color: var(--main-card-text-color);
+  margin: 0;
+  font-size: 12px;
+}
