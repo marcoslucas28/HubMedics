@@ -21,14 +21,16 @@ header {
 
 .nav {
   position: absolute;
-  top: 100%;
+  top: 110%;
   left: 0;
-  width: 100%;
-  flex-direction: row;
+  width: 90%;
+  flex-direction: column;
+  z-index: 100;
   gap: 10px;
   display: flex;
   background-color: #ffffff;
   padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 
   opacity: 0;
   visibility: hidden;
@@ -69,10 +71,13 @@ header {
   border: var(--border-color) 1px solid;
   border-radius: 50%;
   width: 50px;
+  height: 50px;
+  box-sizing: border-box;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 20px 25px;
+  padding: 0;
+  flex: 0 0 50px;
 }
 
 .menu-toggle span {
