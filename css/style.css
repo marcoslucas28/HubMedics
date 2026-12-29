@@ -66,3 +66,23 @@ section h2 {
   font-family: "Red Hat Text", sans-serif;
   color: var(--title-color);
 }
+
+.section-img {
+  width: 342px;
+  border-radius: 24px;
+}
+
+.know-more {
+  color: var(--primary-color);
+  font-family: "Instruments Sans", sans-serif;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.know-more img {
+  width: 13px;
+}
