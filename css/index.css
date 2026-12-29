@@ -219,3 +219,113 @@
 .benefits-content a img {
   width: 13px;
 }
+
+.reviews {
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: var(--primary-color-container);
+}
+
+.reviews-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.reviews-content h2 strong {
+  color: var(--primary-color);
+}
+
+.reviews-content p {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.quant-reviews {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.reviews-imgs {
+  display: flex;
+  align-items: center;
+}
+
+.reviews-imgs img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px #ffffff solid;
+  margin-left: -15px;
+}
+
+.reviews-imgs img:first-child {
+  margin-left: 0;
+}
+
+.quant-reviews span {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+  color: var(--outline-color);
+  font-weight: 700;
+}
+
+.testumonial {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #ffffff;
+  border-radius: 16px;
+}
+
+.client {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile {
+  display: flex;
+  gap: 8px;
+}
+
+.profile img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.details h4 {
+  color: var(--outline-color);
+  font-size: 16px;
+  font-family: "Instrument Sans", sans-serif;
+}
+
+.details span {
+  color: var(--text-color);
+  font-size: 14px;
+  font-family: "Instrument Sans", sans-serif;
+}
+
+.rating {
+  display: flex;
+}
+
+.rating img {
+  width: 16px;
+}
+
+.testumonial blockquote {
+  font-size: 14px;
+  font-family: "Instrument Sans", sans-serif;
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+}
