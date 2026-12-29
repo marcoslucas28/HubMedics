@@ -332,3 +332,45 @@
   font-family: "Instrument Sans", sans-serif;
   color: var(--text-color);
 }
+
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: var(--primary-color);
+  padding: 32px 24px;
+  border-radius: 24px;
+  margin: 0 24px 48px;
+}
+
+.newsletter h2 {
+  color: #ffffff;
+  font-family: "Red Hat Text", sans-serif;
+  font-size: 28px;
+  text-align: center;
+}
+
+.input-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 20px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+}
+
+.input-wrapper button {
+  position: absolute;
+  right: 8px;
+  background: var(--primary-color);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 10px;
+}
