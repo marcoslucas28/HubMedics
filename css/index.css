@@ -127,6 +127,7 @@
   transition: all 0.5s ease-in-out;
   max-width: 258px;
   margin: 0 auto;
+  cursor: pointer;
 }
 
 .service-card.selected {
@@ -579,9 +580,17 @@ footer {
     font-size: 16px;
   }
 
+  .services {
+    padding: 80px 24px;
+  }
+
   .services-cards {
     display: flex;
     flex-direction: row;
+  }
+
+  .benefits {
+    padding: 0 24px 80px;
   }
 
   .footer {

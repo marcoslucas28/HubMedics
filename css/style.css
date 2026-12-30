@@ -41,11 +41,20 @@ h6 {
   text-decoration: none;
   align-items: center;
   justify-content: center;
+  transition: all 0.3s ease-in;
+}
+
+.cta-button:hover {
+  background-color: #0953b4;
 }
 
 .cta-button.reverse {
   background-color: #ffffff;
   border: var(--primary-color) 1px solid;
+}
+
+.cta-button.reverse:hover {
+  background-color: #e5f3ff;
 }
 
 .cta-button.reverse span {
