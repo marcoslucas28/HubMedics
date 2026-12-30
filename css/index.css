@@ -10,6 +10,9 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  max-width: 325px;
+  margin: 0 auto;
+  width: 100%;
 }
 
 .title {
@@ -52,11 +55,16 @@
   gap: 8px;
 }
 
+.hero > img {
+  margin: 0 auto;
+  max-width: 350px;
+}
+
 .data {
   background-color: var(--primary-color);
   display: flex;
   padding: 24px;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
 }
 
@@ -100,6 +108,7 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  max-width: 1100px;
 }
 
 .services-cards {
@@ -116,6 +125,8 @@
   border: var(--border-color) 1px solid;
   border-radius: 16px;
   transition: all 0.5s ease-in-out;
+  max-width: 258px;
+  margin: 0 auto;
 }
 
 .service-card.selected {
@@ -167,6 +178,7 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  max-width: 1100px;
 }
 
 .benefits-content {
@@ -200,12 +212,16 @@
   width: 16px;
 }
 
-.reviews {
+.reviews-section {
+  background-color: var(--primary-color-container);
   padding: 48px 24px;
+}
+
+.reviews {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  background-color: var(--primary-color-container);
+  max-width: 1100px;
 }
 
 .reviews-content {
@@ -262,6 +278,8 @@
   gap: 16px;
   background-color: #ffffff;
   border-radius: 16px;
+  max-width: 630px;
+  margin: 0 auto;
 }
 
 .client {
@@ -315,6 +333,7 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  max-width: 1100px;
 }
 
 .final-cta-content {
@@ -341,6 +360,8 @@
   padding: 32px 24px;
   border-radius: 24px;
   margin: 0 24px 48px;
+  align-items: center;
+  max-width: 800px;
 }
 
 .newsletter h2 {
@@ -355,6 +376,7 @@
   display: inline-flex;
   align-items: center;
   width: 100%;
+  max-width: 620px;
 }
 
 .input-wrapper input {
@@ -376,28 +398,36 @@
 }
 
 footer {
+  display: flex;
+  flex-direction: column;
   background-color: var(--primary-color);
   padding: 32px 0 0;
+}
+
+.footer {
   display: flex;
   flex-direction: column;
   gap: 32px;
+  padding: 32px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-footer h3 {
+.footer h3 {
   color: #ffffff;
   font-size: 20px;
   font-family: "Red Hat Text", sans-serif;
 }
 
-footer > div {
+.footer > div {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding: 0 24px;
 }
 
 .footer-content {
   gap: 16px;
+  max-width: 300px;
 }
 
 .footer-content p {
@@ -432,6 +462,10 @@ footer > div {
   color: var(--main-card-text-color);
 }
 
+.address {
+  max-width: 346px;
+}
+
 .address img {
   width: 100%;
   object-fit: cover;
@@ -450,6 +484,7 @@ footer > div {
   padding: 16px 24px;
   border-top: rgba(255, 255, 255, 0.199) 1px solid;
   box-sizing: border-box;
+  text-align: center;
 }
 
 .copywriter span {
@@ -457,5 +492,123 @@ footer > div {
   font-size: 12px;
   color: var(--main-card-text-color);
   font-weight: 700;
-  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    flex-direction: row;
+  }
+
+  .hero > img {
+    max-width: 400px;
+  }
+
+  .hero-content {
+    padding-bottom: 64px;
+  }
+
+  .data-card h3 {
+    font-size: 38px;
+  }
+
+  .data-card span {
+    font-size: 14px;
+  }
+
+  .services {
+    margin: 0 auto;
+  }
+
+  .services-cards {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 50% 50%;
+  }
+
+  .benefits {
+    flex-direction: row;
+    margin: 0 auto;
+  }
+
+  .benefits .section-img {
+    width: 50%;
+  }
+
+  .benefits-content {
+    width: 536px;
+  }
+
+  .reviews-section {
+    padding: 80px 64px;
+  }
+
+  .reviews {
+    flex-direction: row;
+    margin: 0 auto;
+  }
+
+  .final-cta {
+    flex-direction: row-reverse;
+    margin: 0 auto;
+  }
+
+  .final-cta .section-img {
+    width: 50%;
+  }
+
+  .newsletter {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-content {
+    max-width: 600px;
+  }
+
+  .buttons-hero {
+    flex-direction: row;
+  }
+
+  .title h1 {
+    font-size: 52px;
+  }
+
+  .title p {
+    font-size: 16px;
+  }
+
+  .services-cards {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .footer {
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 70px;
+    padding: 48px 24px;
+    margin: 0 auto;
+  }
+
+  .footer > div {
+    gap: 16px;
+  }
+
+  .userfull-links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0;
+  }
+
+  .address span {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .copywriter span {
+    font-size: 16px;
+  }
 }

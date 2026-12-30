@@ -31,7 +31,7 @@ h6 {
   padding: 0;
 }
 
-.cta-button-mobile {
+.cta-button {
   background-color: var(--primary-color);
   padding: 16px;
   border-radius: 40px;
@@ -43,20 +43,20 @@ h6 {
   justify-content: center;
 }
 
-.cta-button-mobile.reverse {
+.cta-button.reverse {
   background-color: #ffffff;
   border: var(--primary-color) 1px solid;
 }
 
-.cta-button-mobile.reverse span {
+.cta-button.reverse span {
   color: var(--primary-color);
 }
 
-.cta-button-mobile img {
+.cta-button img {
   width: 16px;
 }
 
-.cta-button-mobile span {
+.cta-button span {
   color: var(--white-color);
   font-weight: 600;
   font-family: "Instruments Sans", sans-serif;
@@ -69,8 +69,10 @@ section h2 {
 }
 
 .section-img {
-  width: 342px;
+  width: 100%;
   border-radius: 24px;
+  margin: 0 auto;
+  max-width: 430px;
 }
 
 .know-more {
@@ -86,4 +88,10 @@ section h2 {
 
 .know-more img {
   width: 13px;
+}
+
+@media (min-width: 768px) {
+  section h2 {
+    font-size: 38px;
+  }
 }
